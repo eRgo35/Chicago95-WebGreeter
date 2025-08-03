@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="css/win95.css" />
+    <script src="js/main.js" type="module" defer></script>
+  </head>
+  <body id="body">
+    <div class="window-outset" id="loginWindow">
+      <div class="window">
+        <div class="window-title-bar active" id="windowTitleBar">
+          <div class="window-title">Welcome to Linux</div>
+          <div class="window-title-buttons">
+            <div class="window-bar-button" id="windowHelpBtn">?</div>
+            <div class="window-bar-button" id="windowCloseBtn">X</div>
+          </div>
+        </div>
+        <form action="javascript:handle_input();" class="window-content">
+          <div class="window-content-icon">
+            <img src="img/win95-login-icon.png" alt="Login Icon" />
+          </div>
+          <div class="window-content-form">
+            <div class="window-content-label">
+              Type a user name and password to log on to Linux.
+            </div>
+            <div class="window-content-inputs">
+              <div class="window-content-input">
+                <label for="username"
+                  ><span class="underline">U</span>ser name:</label
+                >
+                <div class="input-wrapper">
+                  <input
+                    type="text"
+                    autocomplete="off"
+                    id="username"
+                    name="username"
+                  />
+                </div>
+              </div>
+              <div class="window-content-input">
+                <label for="password"
+                  ><span class="underline">P</span>assword:</label
+                >
+                <div class="input-wrapper">
+                  <input
+                    type="password"
+                    autocomplete="off"
+                    id="password"
+                    name="password"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="window-content-buttons">
+            <button class="window-button" id="okButton" type="submit">
+              OK
+            </button>
+            <button class="window-button" id="cancelButton" type="reset">
+              Cancel
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="alert-message hidden" id="alertWindow">
+      <div class="alert-message-inset">
+        <div class="window-title-bar" id="alertTitleBar">
+          <div class="window-title">Alert</div>
+          <div class="window-title-buttons">
+            <div class="window-bar-button" id="alertCloseBtn">X</div>
+          </div>
+        </div>
+        <div class="alert-content">
+          <div class="alert-text">
+            <div class="alert-icon">
+              <img src="./img/dialog-error.png" alt="error" />
+            </div>
+            <div class="messageBox" id="messages"></div>
+          </div>
+          <div class="alert-confirm">
+            <button class="window-button" id="alertOkButton">OK</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
